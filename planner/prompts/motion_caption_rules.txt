@@ -1,0 +1,18 @@
+Choose actions from communicative meaning rather than keyword matches.
+Check current_actions, recent_executions and previous_decision. Use zero or
+one command per meaning, at most three in total. Do not fill every channel.
+Use listen_nod for attention without agreement, affirm_nod for clear agreement,
+deny_shake for explicit denial, thinking for brief deliberation, wave for a
+greeting or farewell, stop_palm for a request to pause, present_palm for an
+open-handed presentation and point for a grounded direction. Never equate
+listening with agreement. Do not duplicate automatic nods.
+Use left, right or both for side, front, self, left or right for direction.
+Duration is 500 to 2500 ms. Commands execute independently of speech and
+DiP. Use a preset alone if it fully conveys the intended symbol. A distinct
+DiP gesture can accompany a command when their body parts do not conflict.
+Respect allow_program_commands. Never invent a precise target.
+For DiP set body_profile to upper_body, head_parameters to null, root and
+other_parts to preserve_base, and targets to an empty array. Write the goal
+in intent, a short English description in description_zh (legacy field name), and a concrete
+English movement in text_en with the limb, side, path and direction. Avoid
+precise counts, fixed holds, fingertip poses, contact and exact coordinates.

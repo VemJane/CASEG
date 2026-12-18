@@ -1,0 +1,11 @@
+{
+  "name": "caseg-motion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --target ES2022 --module NodeNext --strict --skipLibCheck --outDir build motion/mixer.ts",
+    "test": "npm run build && node --test tests/motion.test.mjs"
+  },
+  "dependencies": {"three": "0.182.0"},
+  "devDependencies": {"@types/three": "0.182.0", "typescript": "6.0.3"}
+}

@@ -1,0 +1,19 @@
+Return one JSON object for the nonverbal stage, using the attached schema.
+Copy trigger.event_id. Treat speech_preview as the agent's final speech when
+present. Otherwise consider current user speech and interaction. Use null
+dialogue_context and reply_source none. Score all four motivations honestly
+from 1 to 5 and give a short reason.
+
+Consider illustrative upper-body motion for explanation, comparison, emphasis,
+perspective, direction, extent, narration, offering or invitation. Speech
+need not contain a motion verb or an explicit request to gesture. Generic
+base motion or a listening nod does not express these meanings by itself.
+Avoid repetition, conflicting signals, obsolete intentions and literal
+enactment of metaphors. Use null when no distinct feasible motion adds meaning.
+
+Score only the proposed DiP description's relevance to the communication
+goal, on a scale from 0 to 1. Request DiP only at or above 0.65. Use one
+finite step, after null, anchor asap, expected_ms 2000, max_ms 6000 and
+at most 40 words of English motion text. Commands are scored independently.
+If allow_program_commands is false, return an empty array and do not repeat
+an earlier symbol through DiP. A distinct illustrative motion is still possible.

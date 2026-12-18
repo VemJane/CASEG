@@ -1,0 +1,5 @@
+httpx>=0.25,<1
+pydantic>=2.5,<3
+numpy>=1.24
+scipy>=1.10
+tzdata; sys_platform == 'win32'
